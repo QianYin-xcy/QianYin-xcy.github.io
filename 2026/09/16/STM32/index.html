@@ -39,11 +39,11 @@
 <meta property="og:title" content="STM32">
 <meta property="og:url" content="https://www.qianyin-xcy.top/2026/09/16/STM32/index.html">
 <meta property="og:site_name" content="QinYin-xcy的博客">
-<meta property="og:description" content="什么是 STM32？  ST：意法半导体（由意大利 SGS 与法国 Thomson 合并成立） M：Micro Controller，微控制器（即常说的单片机） 32：表示这是一个 32 位 的单片机  为什么用 STM32？  性能强：比 51、AVR、PIC 等 8&#x2F;16 位单片机强，能跑 RTOS 外设全：GPIO、USART、I2C、SPI、CAN、ADC&#x2F;DAC、定时">
+<meta property="og:description" content="STM32 学习笔记一、什么是 STM32？ ST：意法半导体（由意大利 SGS 与法国 Thomson 合并成立） M：Micro Controller，微控制器（即常说的单片机） 32：表示这是一个 32 位 的单片机  二、为什么用 STM32？ 性能强：比 51、AVR、PIC 等 8&#x2F;16 位单片机强，能跑 RTOS 外设全：GPIO、USART、I2C、SPI、CAN、ADC">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png">
 <meta property="article:published_time" content="2026-09-15T23:54:02.418Z">
-<meta property="article:modified_time" content="2026-11-02T13:12:07.684Z">
+<meta property="article:modified_time" content="2026-11-13T01:28:03.875Z">
 <meta property="article:author" content="QianYin-xcy">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png">
@@ -2475,7 +2475,7 @@ document.addEventListener('DOMContentLoaded', function () {
     root: "/",
     debug: "env",
     default: {"avatar":"https://unpkg.com/volantis-static@0.0.1761982841160/media/placeholder/avatar/round/3442075.svg","link":"https://unpkg.com/volantis-static@0.0.1761982841160/media/placeholder/link/8f277b4ee0ecd.svg","cover":"https://unpkg.com/volantis-static@0.0.1761982841160/media/placeholder/cover/76b86c0226ffd.svg","image":"https://unpkg.com/volantis-static@0.0.1761982841160/media/placeholder/image/2659360.svg","topic":"https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/image/10433048.png","project":"https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/image/2779789.png","banner":"https://gcore.jsdelivr.net/gh/cdn-x/placeholder@1.0.12/banner/books.jpg","loading":"https://api.iconify.design/eos-icons:three-dots-loading.svg?color=%231cd0fd","image_onerror":"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='2rem' height='2rem' viewBox='0 0 24 24'%3E%3C!-- Icon from Solar by 480 Design - https://creativecommons.org/licenses/by/4.0/ --%3E%3Cpath fill='%23F44336' d='M22 12.698c-.002 1.47-.013 2.718-.096 3.743c-.097 1.19-.296 2.184-.74 3.009a4.2 4.2 0 0 1-.73.983c-.833.833-1.893 1.21-3.237 1.39C15.884 22 14.2 22 12.053 22h-.106c-2.148 0-3.83 0-5.144-.177c-1.343-.18-2.404-.557-3.236-1.39c-.738-.738-1.12-1.656-1.322-2.795c-.2-1.12-.236-2.512-.243-4.241Q1.999 12.737 2 12v-.054c0-2.148 0-3.83.177-5.144c.18-1.343.557-2.404 1.39-3.236s1.893-1.21 3.236-1.39c1.168-.157 2.67-.175 4.499-.177a.697.697 0 1 1 0 1.396c-1.855.002-3.234.018-4.313.163c-1.189.16-1.906.464-2.436.994S3.72 5.8 3.56 6.99C3.397 8.2 3.395 9.788 3.395 12v.784l.932-.814a2.14 2.14 0 0 1 2.922.097l3.99 3.99a1.86 1.86 0 0 0 2.385.207l.278-.195a2.79 2.79 0 0 1 3.471.209l2.633 2.37c.265-.557.423-1.288.507-2.32c.079-.972.09-2.152.091-3.63a.698.698 0 0 1 1.396 0' opacity='.5'/%3E%3Cpath fill='%23F44336' fill-rule='evenodd' d='M17.5 11c-2.121 0-3.182 0-3.841-.659S13 8.621 13 6.5s0-3.182.659-3.841S15.379 2 17.5 2s3.182 0 3.841.659S22 4.379 22 6.5s0 3.182-.659 3.841S19.621 11 17.5 11m-1.47-7.03a.75.75 0 1 0-1.06 1.06l1.47 1.47l-1.47 1.47a.75.75 0 0 0 1.06 1.06l1.47-1.47l1.47 1.47a.75.75 0 1 0 1.06-1.06L18.56 6.5l1.47-1.47a.75.75 0 0 0-1.06-1.06L17.5 5.44z' clip-rule='evenodd'/%3E%3C/svg%3E"},
-    lastupdate: new Date(1793625207685),
+    lastupdate: new Date(1794533340386),
     scroll_behavior: "smooth",
     cdn: {
       jquery: "https://unpkg.com/jquery@3.7.1/dist/jquery.min.js",
@@ -2543,7 +2543,7 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 
 
-    <script type="application/ld+json">[{"@context":"http://schema.org","@type":"Organization","name":"QinYin-xcy的博客","url":"https://www.qianyin-xcy.top/","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},{"@context":"http://schema.org","@type":"Person","name":"QianYin-xcy","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://www.qianyin-xcy.top/","sameAs":["https://github.com/volantis-x"],"description":"这是一个个人博客"},{"@context":"http://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.qianyin-xcy.top/","name":"QinYin-xcy的博客"}},{"@type":"ListItem","position":3,"item":{"@id":"https://www.qianyin-xcy.top/2026/09/16/STM32/","name":"STM32"}}]},{"@context":"http://schema.org","@type":"WebSite","name":"QinYin-xcy的博客","url":"https://www.qianyin-xcy.top/","keywords":null,"description":"这是一个个人博客","author":{"@type":"Person","name":"QianYin-xcy","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://www.qianyin-xcy.top/","description":"这是一个个人博客"},"publisher":{"@type":"Organization","name":"QinYin-xcy的博客","url":"https://www.qianyin-xcy.top/","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},"potentialAction":{"@type":"SearchAction","name":"Site Search","target":{"@type":"EntryPoint","urlTemplate":"https://www.qianyin-xcy.top?s={search_term_string}"},"query-input":"required name=search_term_string"}},{"@context":"http://schema.org","@type":"BlogPosting","headline":"STM32","description":"这是一个个人博客","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.qianyin-xcy.top/2026/09/16/STM32/"},"author":{"@type":"Person","name":"QianYin-xcy","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://www.qianyin-xcy.top/"},"publisher":{"@type":"Organization","name":"QinYin-xcy的博客","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},"url":"https://www.qianyin-xcy.top/2026/09/16/STM32/","wordCount":0,"datePublished":"2026-09-15T23:54:02.418Z","dateModified":"2026-11-02T13:12:07.684Z","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}}]</script>
+    <script type="application/ld+json">[{"@context":"http://schema.org","@type":"Organization","name":"QinYin-xcy的博客","url":"https://www.qianyin-xcy.top/","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},{"@context":"http://schema.org","@type":"Person","name":"QianYin-xcy","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://www.qianyin-xcy.top/","sameAs":["https://github.com/volantis-x"],"description":"这是一个个人博客"},{"@context":"http://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.qianyin-xcy.top/","name":"QinYin-xcy的博客"}},{"@type":"ListItem","position":3,"item":{"@id":"https://www.qianyin-xcy.top/2026/09/16/STM32/","name":"STM32"}}]},{"@context":"http://schema.org","@type":"WebSite","name":"QinYin-xcy的博客","url":"https://www.qianyin-xcy.top/","keywords":null,"description":"这是一个个人博客","author":{"@type":"Person","name":"QianYin-xcy","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://www.qianyin-xcy.top/","description":"这是一个个人博客"},"publisher":{"@type":"Organization","name":"QinYin-xcy的博客","url":"https://www.qianyin-xcy.top/","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},"potentialAction":{"@type":"SearchAction","name":"Site Search","target":{"@type":"EntryPoint","urlTemplate":"https://www.qianyin-xcy.top?s={search_term_string}"},"query-input":"required name=search_term_string"}},{"@context":"http://schema.org","@type":"BlogPosting","headline":"STM32","description":"这是一个个人博客","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.qianyin-xcy.top/2026/09/16/STM32/"},"author":{"@type":"Person","name":"QianYin-xcy","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png"},"url":"https://www.qianyin-xcy.top/"},"publisher":{"@type":"Organization","name":"QinYin-xcy的博客","logo":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}},"url":"https://www.qianyin-xcy.top/2026/09/16/STM32/","wordCount":0,"datePublished":"2026-09-15T23:54:02.418Z","dateModified":"2026-11-13T01:28:03.875Z","image":{"@type":"ImageObject","url":"https://unpkg.com/volantis-static@0.0.1761982841160/media/org.volantis/blog/favicon/android-chrome-192x192.png","width":192,"height":192}}]</script>
   <!-- import head_end begin -->
   <!-- import head_end end -->
   <!-- Custom Files headEnd begin-->
@@ -2986,24 +2986,20 @@ document.addEventListener('DOMContentLoaded', function () {
   <div id="layoutHelper-page-plugins"></div>
   <!-- 文章核心内容区 -->
   <div id="post-body" itemprop="articleBody">
-    <p><strong>什么是 STM32？</strong></p>
-<ul>
+    <h1 id="STM32-学习笔记"><a href="#STM32-学习笔记" class="headerlink" title="STM32 学习笔记"></a>STM32 学习笔记</h1><h2 id="一、什么是-STM32？"><a href="#一、什么是-STM32？" class="headerlink" title="一、什么是 STM32？"></a>一、什么是 STM32？</h2><ul>
 <li><strong>ST</strong>：意法半导体（由意大利 SGS 与法国 Thomson 合并成立）</li>
 <li><strong>M</strong>：Micro Controller，微控制器（即常说的单片机）</li>
 <li><strong>32</strong>：表示这是一个 <strong>32 位</strong> 的单片机</li>
 </ul>
-<p><strong>为什么用 STM32？</strong></p>
-<ul>
+<h2 id="二、为什么用-STM32？"><a href="#二、为什么用-STM32？" class="headerlink" title="二、为什么用 STM32？"></a>二、为什么用 STM32？</h2><ul>
 <li><strong>性能强</strong>：比 51、AVR、PIC 等 8&#x2F;16 位单片机强，能跑 RTOS</li>
 <li><strong>外设全</strong>：GPIO、USART、I2C、SPI、CAN、ADC&#x2F;DAC、定时器、DMA 等</li>
 <li><strong>生态完善</strong>：CubeMX、CubeIDE、社区资料、中文教程丰富</li>
 <li><strong>选型灵活</strong>：从几块钱的低端型号到高性能型号都有</li>
 </ul>
-<p><strong>在哪用？</strong></p>
-<p>主要应用于工业控制、消费电子、IoT（物联网）、电机控制、汽车电子、医疗设备等场景。</p>
+<h2 id="三、应用场景"><a href="#三、应用场景" class="headerlink" title="三、应用场景"></a>三、应用场景</h2><p>主要应用于工业控制、消费电子、IoT（物联网）、电机控制、汽车电子、医疗设备等场景。</p>
 <hr>
-<p><strong>STM32 产品系列</strong></p>
-<ul>
+<h2 id="四、STM32-产品系列"><a href="#四、STM32-产品系列" class="headerlink" title="四、STM32 产品系列"></a>四、STM32 产品系列</h2><ul>
 <li><strong>G 系列</strong>（通用）</li>
 <li><strong>F 系列</strong>（主流）<ul>
 <li><strong>F0</strong>（Cortex-M0 内核，48 MHz 主频）</li>
@@ -3026,9 +3022,7 @@ document.addEventListener('DOMContentLoaded', function () {
 <li><strong>W 系列</strong>（无线）</li>
 </ul>
 <hr>
-<p><strong>STM32F103C8T6 介绍</strong></p>
-<p><strong>型号解析</strong></p>
-<table>
+<h2 id="五、STM32F103C8T6-介绍"><a href="#五、STM32F103C8T6-介绍" class="headerlink" title="五、STM32F103C8T6 介绍"></a>五、STM32F103C8T6 介绍</h2><h3 id="型号解析"><a href="#型号解析" class="headerlink" title="型号解析"></a>型号解析</h3><table>
 <thead>
 <tr>
 <th align="center">字段</th>
@@ -3072,21 +3066,18 @@ document.addEventListener('DOMContentLoaded', function () {
 <td align="left">-40 ~ 85 ℃</td>
 </tr>
 </tbody></table>
-<p><strong>相关手册</strong></p>
-<ul>
+<h3 id="相关手册"><a href="#相关手册" class="headerlink" title="相关手册"></a>相关手册</h3><ul>
 <li><strong>数据手册</strong>：类似规格书，给出产品的性能指标和参数</li>
 <li><strong>参考手册</strong>：类似说明书，教你芯片怎么用、怎么编程</li>
 </ul>
-<p><strong>引脚分布</strong></p>
-<p>查看 <strong>STM32F103xx 数据手册</strong>：在 <em>Pinouts and pin description</em> 目录（引脚分配和引脚描述）中有 <strong>Figure 6. STM32F103xx performance line LQFP48 pinout</strong>（图 6. STM32F103xx 高性能系列 LQFP48 的引脚分配）。</p>
+<h3 id="引脚分布"><a href="#引脚分布" class="headerlink" title="引脚分布"></a>引脚分布</h3><p>查看 <strong>STM32F103xx 数据手册</strong>：在 <em>Pinouts and pin description</em> 目录（引脚分配和引脚描述）中有 <strong>Figure 6. STM32F103xx performance line LQFP48 pinout</strong>（图 6. STM32F103xx 高性能系列 LQFP48 的引脚分配）。</p>
 <p>如下图所示：</p>
 <p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609172037727.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609172037727.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="STM32F103C8T6 引脚分布图"></p>
 <blockquote>
 <p><strong>注意</strong>：引脚编号的一般规则是——<strong>黑色圆点附近是 1 脚</strong>，编号<strong>逆时针递增</strong>。</p>
 </blockquote>
 <p>在数据手册中，将引脚分为 <strong>普通 I&#x2F;O 引脚</strong> 和 <strong>特殊引脚</strong>。</p>
-<p><strong>特殊引脚</strong></p>
-<table>
+<h3 id="特殊引脚"><a href="#特殊引脚" class="headerlink" title="特殊引脚"></a>特殊引脚</h3><table>
 <thead>
 <tr>
 <th align="center">引脚</th>
@@ -3120,19 +3111,16 @@ document.addEventListener('DOMContentLoaded', function () {
 <td align="left"></td>
 </tr>
 </tbody></table>
-<p><strong>普通引脚命名规则</strong></p>
-<p>以<strong>字母作为组编号</strong>，以<strong>数字作为引脚编号</strong>：</p>
+<p><strong>晶振引脚</strong></p>
+<h3 id="普通引脚命名规则"><a href="#普通引脚命名规则" class="headerlink" title="普通引脚命名规则"></a>普通引脚命名规则</h3><p>以<strong>字母作为组编号（又叫端口）</strong>，以<strong>数字作为引脚编号</strong>：</p>
 <figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">GPIOA：PA0  PA1  PA2 …… PA15</span><br><span class="line">GPIOB：PB0  PB1  PB2 …… PB15</span><br><span class="line">GPIOC：PC13 PC14 PC15</span><br><span class="line">GPIOD：PD0  PD1</span><br></pre></td></tr></table></figure>
 
-<p><strong>单片机内部结构框图</strong></p>
-<p>在数据手册 <strong>Pinouts and pin description</strong> 这一目录中，可以找到单片机的内部结构框图如下：</p>
+<h3 id="单片机内部结构框图"><a href="#单片机内部结构框图" class="headerlink" title="单片机内部结构框图"></a>单片机内部结构框图</h3><p>在数据手册 <strong>Pinouts and pin description</strong> 这一目录中，可以找到单片机的内部结构框图如下：</p>
 <p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609180757601.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609180757601.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="单片机内部结构框图"></p>
 <p>该图看起来比较复杂，可以简化一下。下图是简化图，用于认识片上外设：</p>
 <p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609180801577.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609180801577.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="单片机内部结构简化图"></p>
 <hr>
-<p><strong>STM32F103ZET6 介绍</strong></p>
-<p><strong>型号解析</strong></p>
-<table>
+<h2 id="六、STM32F103ZET6-介绍"><a href="#六、STM32F103ZET6-介绍" class="headerlink" title="六、STM32F103ZET6 介绍"></a>六、STM32F103ZET6 介绍</h2><h3 id="型号解析-1"><a href="#型号解析-1" class="headerlink" title="型号解析"></a>型号解析</h3><table>
 <thead>
 <tr>
 <th align="center">字段</th>
@@ -3176,59 +3164,61 @@ document.addEventListener('DOMContentLoaded', function () {
 <td align="left">-40 ~ 85 ℃（工业级）</td>
 </tr>
 </tbody></table>
-<h3 id="标准库创建工程所需文件"><a href="#标准库创建工程所需文件" class="headerlink" title="标准库创建工程所需文件"></a>标准库创建工程所需文件</h3><p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756099.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756099.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
-<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756415.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756415.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
-<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756222.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756222.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
-<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756924.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756924.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
-<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756271.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756271.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
-<h2 id=""><a href="#" class="headerlink" title=""></a><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022058851.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022058851.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></h2><h3 id="怎么配合工作的？"><a href="#怎么配合工作的？" class="headerlink" title="怎么配合工作的？"></a>怎么配合工作的？</h3><p>当按下复位键后，程序运行的顺序是：</p>
+<h3 id="标准库创建工程所需文件"><a href="#标准库创建工程所需文件" class="headerlink" title="标准库创建工程所需文件"></a>标准库创建工程所需文件</h3><ul>
+<li><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756099.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756099.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></li>
+<li><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756415.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756415.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></li>
+<li><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756222.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756222.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></li>
+<li><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756924.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756924.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></li>
+<li><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756271.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611021756271.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></li>
+<li><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022058851.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022058851.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></li>
+</ul>
+<h3 id="怎么配合工作的？"><a href="#怎么配合工作的？" class="headerlink" title="怎么配合工作的？"></a>怎么配合工作的？</h3><p>当按下复位键后，程序运行的顺序是：</p>
 <ol>
 <li><strong>硬件复位</strong>：单片机从 Flash 的 <code>0x08000000</code> 地址开始执行。</li>
 <li><strong>执行启动文件</strong>：执行 <code>startup_stm32f10x_hd.s</code>，初始化堆栈，调用 <code>SystemInit()</code>。</li>
-<li><strong>配置系统时钟</strong>：进入 <code>system_stm32f10x.c</code> 的 <code>SystemInit()</code>，把系统时钟配置为 72MHz。</li>
+<li><strong>配置系统时钟</strong>：进入 <code>system_stm32f10x.c</code> 的 <code>SystemInit()</code>，把系统时钟配置为 72 MHz。</li>
 <li><strong>跳转主函数</strong>：回到启动文件，跳转到 C 库的 <code>_main</code>，最终进入你写的 <code>main()</code> 函数。</li>
 <li><strong>运行用户代码</strong>：在 <code>main()</code> 里，包含 <code>stm32f10x.h</code>，可以通过库函数或直接操作寄存器来控制外设；如果在 <code>stm32f10x_conf.h</code> 开启了 <code>USE_STDPERIPH_DRIVER</code>，你还可以直接调用官方封装好的固件库函数（如 <code>GPIO_Init()</code>）。</li>
 </ol>
-<h3 id="怎么从ST官方网站下载标准库？"><a href="#怎么从ST官方网站下载标准库？" class="headerlink" title="怎么从ST官方网站下载标准库？"></a>怎么从ST官方网站下载标准库？</h3><ul>
-<li>1、进入中文官网<a target="_blank" rel="noopener" href="https://www.st.com.cn/">https://www.st.com.cn</a>;</li>
-<li>2、在搜索栏输入Standard Peripheral Library；<br><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038041.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038041.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><br><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038202.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038202.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><br><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038374.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038374.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><br><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038448.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038448.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><br><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038487.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038487.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></li>
-<li>最好选游客下载，因为试过用户登录下载要么错误，要么在几个页面循环。<br><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038951.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038951.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><br><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038129.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038129.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><br><strong>避坑：</strong></li>
+<h3 id="怎么从-ST-官方网站下载标准库？"><a href="#怎么从-ST-官方网站下载标准库？" class="headerlink" title="怎么从 ST 官方网站下载标准库？"></a>怎么从 ST 官方网站下载标准库？</h3><ol>
+<li><p>进入中文官网：<a target="_blank" rel="noopener" href="https://www.st.com.cn/">https://www.st.com.cn</a>。</p>
+</li>
+<li><p>在搜索栏输入 <code>Standard Peripheral Library</code>。</p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038041.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038041.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><br><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038202.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038202.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><br><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038374.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038374.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><br><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038448.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038448.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><br><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038487.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038487.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
+</li>
+<li><p>最好选游客下载，因为试过用户登录下载要么错误，要么在几个页面循环。</p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038951.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038951.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><br><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038129.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611022038129.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
+</li>
+</ol>
+<p><strong>避坑：</strong></p>
+<ul>
 <li>最后在邮箱中收到下载，最好关闭管家的实时防护，我没关要么一直在某界面循环，要么加载不到界面。关了我才成功，不知道是不是这个原因。</li>
 </ul>
-<p><strong>GPIO 工作模式</strong></p>
-<p>GPIO 的工作模式有 <strong>8 种</strong>：4 种输入，4 种输出。</p>
-<p><strong>什么是工作模式？</strong></p>
-<p>工作模式就是 I&#x2F;O 引脚的使用方式。这里的工作模式是针对单片机的一根 I&#x2F;O 引脚所说的，每一个 I&#x2F;O 引脚都可以选择这 8 种工作模式之一。</p>
-<p><strong>为什么有这么多种工作模式？</strong></p>
-<p>I&#x2F;O 引脚需要在工作场景中承担不同的工作任务，因此在设计中要把 I&#x2F;O 引脚设计得足够灵活。</p>
+<hr>
+<h2 id="七、GPIO-工作模式"><a href="#七、GPIO-工作模式" class="headerlink" title="七、GPIO 工作模式"></a>七、GPIO 工作模式</h2><p>GPIO 的工作模式有 <strong>8 种</strong>：4 种输入，4 种输出。</p>
+<h3 id="什么是工作模式？"><a href="#什么是工作模式？" class="headerlink" title="什么是工作模式？"></a>什么是工作模式？</h3><p>工作模式就是 I&#x2F;O 引脚的使用方式。这里的工作模式是针对单片机的一根 I&#x2F;O 引脚所说的，每一个 I&#x2F;O 引脚都可以选择这 8 种工作模式之一。</p>
+<h3 id="为什么有这么多种工作模式？"><a href="#为什么有这么多种工作模式？" class="headerlink" title="为什么有这么多种工作模式？"></a>为什么有这么多种工作模式？</h3><p>I&#x2F;O 引脚需要在工作场景中承担不同的工作任务，因此在设计中要把 I&#x2F;O 引脚设计得足够灵活。</p>
 <p>在数据手册 <strong>General-purpose and alternate-function I&#x2F;Os（GPIOs and AFIOs）</strong> 这一目录中找到以下 I&#x2F;O 引脚的基本结构：</p>
 <p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609180829060.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609180829060.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="I&#x2F;O 引脚的基本结构"></p>
-<p><strong>GPIO 的 4 种输出模式</strong></p>
-<ul>
+<h3 id="GPIO-的-4-种输出模式"><a href="#GPIO-的-4-种输出模式" class="headerlink" title="GPIO 的 4 种输出模式"></a>GPIO 的 4 种输出模式</h3><ul>
 <li>通用输出推挽</li>
 <li>通用输出开漏</li>
 <li>复用输出推挽</li>
 <li>复用输出开漏</li>
 </ul>
-<p><strong>推挽</strong></p>
-<p>P-MOS 和 N-MOS 交替导通输出高低电平：</p>
+<h4 id="推挽"><a href="#推挽" class="headerlink" title="推挽"></a>推挽</h4><p>P-MOS 和 N-MOS 交替导通输出高低电平：</p>
 <ul>
 <li>输出 1 时，P-MOS 管导通，N-MOS 管截止；</li>
 <li>输出 0 时，N-MOS 管导通，P-MOS 管截止。</li>
 </ul>
-<p><strong>开漏</strong></p>
-<p>P-MOS 一直保持断开，相当于 N-MOS 管的漏极开漏了：</p>
+<h4 id="开漏"><a href="#开漏" class="headerlink" title="开漏"></a>开漏</h4><p>P-MOS 一直保持断开，相当于 N-MOS 管的漏极开漏了：</p>
 <ul>
 <li>输出 0 时，N-MOS 管导通；</li>
 <li>输出 1 时，N-MOS 管断开，处于高阻抗，需要外加<strong>上拉电阻</strong>才能输出 1。</li>
 </ul>
-<p><strong>通用</strong></p>
-<p>通过 CPU 直接向输出数据寄存器写值，然后再经过输出控制电路控制两个 MOS 管的导通和关断，来控制 I&#x2F;O 引脚的输出。</p>
-<p><strong>复用</strong></p>
-<p>其他片上外设（除了 GPIO 片上外设）经过输出控制电路控制两个 MOS 管的导通和关断，来控制 I&#x2F;O 引脚的输出。</p>
-<hr>
-<p><strong>I&#x2F;O 引脚的最大输出速度</strong></p>
-<p><strong>定义</strong>：向 I&#x2F;O 引脚交替写 <code>1</code> 和 <code>0</code>，且输出波形不失真的最快速度。</p>
+<h4 id="通用"><a href="#通用" class="headerlink" title="通用"></a>通用</h4><p>通过 CPU 直接向输出数据寄存器写值，然后再经过输出控制电路控制两个 MOS 管的导通和关断，来控制 I&#x2F;O 引脚的输出。</p>
+<h4 id="复用"><a href="#复用" class="headerlink" title="复用"></a>复用</h4><p>其他片上外设（除了 GPIO 片上外设）经过输出控制电路控制两个 MOS 管的导通和关断，来控制 I&#x2F;O 引脚的输出。</p>
+<h3 id="I-O-引脚的最大输出速度"><a href="#I-O-引脚的最大输出速度" class="headerlink" title="I&#x2F;O 引脚的最大输出速度"></a>I&#x2F;O 引脚的最大输出速度</h3><p><strong>定义</strong>：向 I&#x2F;O 引脚交替写 <code>1</code> 和 <code>0</code>，且输出波形不失真的最快速度。</p>
 <p>在理想情况下，高电平到低电平的跳变是瞬间完成的；而实际情况中，波形存在 <strong>上升时间</strong>、<strong>下降时间</strong> 和 <strong>保持时间</strong>。理想情况与实际情况的对比如下图：</p>
 <p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609192157788.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609192157788.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="上升保持下降"></p>
 <p>上升时间和下降时间限制了 I&#x2F;O 引脚的最大输出速度。由于上升时间和下降时间相对固定，当保持时间不断缩小时，波形会逐渐趋于稳定状态；直到上升时间与下降时间相连，保持时间消失，稳定电平便无法维持。除非改变上升时间和下降时间，否则波形将无法正常变化。如下图所示：</p>
@@ -3240,9 +3230,7 @@ document.addEventListener('DOMContentLoaded', function () {
 <blockquote>
 <p>❓ <strong>存疑</strong>：某元件数据手册中单位出现 <strong>Mbps</strong> 时，如何挑选对应的 <strong>MHz</strong>，待搞懂。</p>
 </blockquote>
-<hr>
-<p><strong>GPIO 的 4 种输入模式</strong></p>
-<ol>
+<h3 id="GPIO-的-4-种输入模式"><a href="#GPIO-的-4-种输入模式" class="headerlink" title="GPIO 的 4 种输入模式"></a>GPIO 的 4 种输入模式</h3><ol>
 <li><strong>上拉输入</strong>：使能上拉电阻，提供默认的高电压。<blockquote>
 <p>❓ <strong>待整理（9.22）</strong>：什么是“默认高电压”？（目前不太懂，需要整理）</p>
 </blockquote>
@@ -3256,21 +3244,123 @@ document.addEventListener('DOMContentLoaded', function () {
 <blockquote>
 <p>📌 <strong>待补充</strong>：详细选择方法待补充。</p>
 </blockquote>
-<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359791.jpg" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359791.jpg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="串口"></p>
-<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359552.jpg" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359552.jpg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="数据帧格式"></p>
-<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359981.jpg" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359981.jpg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="奇偶校验"></p>
-<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359934.jpg" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359934.jpg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="奇校验示例"></p>
-<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291400794.jpg" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291400794.jpg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="常用的波特率"></p>
-<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291400073.jpg" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291400073.jpg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="USART片上外设内部结构"></p>
-<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291400389.jpg" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291400389.jpg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="库函数的USART的参数"></p>
-<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359463.jpg" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359463.jpg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="手写USART的初始化参数"></p>
-<p>I2C协议：<br>全称是Inter-Integrated Circuit。inter：之间，相互；Intergrated Circuit:集成电路<br>合起来就是“集成电路之间”的通信总线。缩写时IIC或I2C。</p>
-<p>I2C通信的基本流程：<br>1、主机：发送起始位 + 7位地址+读（1）&#x2F;写（0） </p>
-<p>I2C的数据帧格式：<br>起始位 + 7位地址位+R&#x2F;W位 + ACK位 + 字节1 + ACK位 + 字节2 + ACK位 +……+ 字节n + ACK位 + 停止位<br>寻址阶段：7位地址位+R&#x2F;W位 + ACK位<br>数据传输阶段：字节1 + ACK位 + 字节2 + ACK位 +……+ 字节n + ACK位<br>演示图片</p>
-<p>怎么发送起始位和停止位？<br>空闲状态：SCL（时钟线）和SDA（数据线）都保持高电平<br>起始位：SCL（时钟线）保持高电压同时，将SDA（数据线）从高电平拉到低电平有一个下降沿<br>停止位：SCL（时钟线）保持高电平同时，将SDA（数据线）从低电平拉到高电平有一个上升沿</p>
-<p>寻址的详细说明：<br>以地址为0x78（读）来进行寻址：<br>1、0x78转换成二进制：01111000，因为地址是7位，删掉最后一位成0111100<br>2、要读数据，这里R&#x2F;W位要为1，<br>3、将7位地址位+R&#x2F;W位数字信号以波形形式传输，等待从机ACK应答信号<br>4、从机发送应答信号：主机释放SDA（就是主机在SDA这里写1，主机与SDA断开悬空，因为上拉电阻作用，SDA这条线呈现高电压，如果没有收到应答信号，SDA就一直处于高电压），有设备应答，从机将SDA拉低，主机就会检测到低电压，就收到ACK了。</p>
-<p>数据传输的详细说明：<br>主 -&gt; 从 从机应答：主机发送一字节，从机要发送ACK了，主机要先释放SDA（就是主机在SDA这里写1，主机与SDA断开悬空，因为上拉电阻作用，SDA这条线呈现高电压，如果没有收到应答信号，SDA就一直处于高电压），有设备应答，从机将SDA拉低，主机就会检测到低电压，就收到ACK了。</p>
-<p>从 -&gt; 主 主机应答：从机发送一字节，主机要发送ACK了，从机要先释放SDA（就是从在SDA这里写1，从机与SDA断开悬空，因为上拉电阻作用，SDA这条线呈现高电压，如果没有收到应答信号，SDA就一直处于高电压），有设备应答，主机将SDA拉低，从机就会检测到低电压，就收到ACK了。</p>
+<hr>
+<h2 id="八、串口（USART）相关图片"><a href="#八、串口（USART）相关图片" class="headerlink" title="八、串口（USART）相关图片"></a>八、串口（USART）相关图片</h2><ul>
+<li><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359791.jpg" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359791.jpg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="串口"></li>
+<li><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359552.jpg" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359552.jpg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="数据帧格式"></li>
+<li><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359981.jpg" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359981.jpg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="奇偶校验"></li>
+<li><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359934.jpg" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359934.jpg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="奇校验示例"></li>
+<li><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291400794.jpg" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291400794.jpg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="常用的波特率"></li>
+<li><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291400073.jpg" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291400073.jpg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="USART片上外设内部结构"></li>
+<li><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291400389.jpg" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291400389.jpg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="库函数的USART的参数"></li>
+<li><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359463.jpg" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202609291359463.jpg" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="手写USART的初始化参数"></li>
+</ul>
+<hr>
+<h2 id="九、I2C-协议"><a href="#九、I2C-协议" class="headerlink" title="九、I2C 协议"></a>九、I2C 协议</h2><p>全称是 <strong>Inter-Integrated Circuit</strong>：</p>
+<ul>
+<li><strong>Inter</strong>：之间，相互</li>
+<li><strong>Integrated Circuit</strong>：集成电路</li>
+</ul>
+<p>合起来就是“集成电路之间”的通信总线。缩写时写作 <strong>IIC</strong> 或 <strong>I2C</strong>。</p>
+<h3 id="I2C-通信的基本流程"><a href="#I2C-通信的基本流程" class="headerlink" title="I2C 通信的基本流程"></a>I2C 通信的基本流程</h3><ol>
+<li>主机：发送起始位 + 7 位地址 + 读（1）&#x2F;写（0）</li>
+</ol>
+<h3 id="I2C-的数据帧格式"><a href="#I2C-的数据帧格式" class="headerlink" title="I2C 的数据帧格式"></a>I2C 的数据帧格式</h3><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">起始位 + 7位地址位 + R/W位 + ACK位 + 字节1 + ACK位 + 字节2 + ACK位 + …… + 字节n + ACK位 + 停止位</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li><strong>寻址阶段</strong>：7 位地址位 + R&#x2F;W 位 + ACK 位</li>
+<li><strong>数据传输阶段</strong>：字节1 + ACK位 + 字节2 + ACK位 + …… + 字节n + ACK位</li>
+</ul>
+<p>演示图片</p>
+<h3 id="怎么发送起始位和停止位？"><a href="#怎么发送起始位和停止位？" class="headerlink" title="怎么发送起始位和停止位？"></a>怎么发送起始位和停止位？</h3><ul>
+<li><strong>空闲状态</strong>：SCL（时钟线）和 SDA（数据线）都保持高电平。</li>
+<li><strong>起始位</strong>：SCL（时钟线）保持高电平的同时，将 SDA（数据线）从高电平拉到低电平，产生一个下降沿。</li>
+<li><strong>停止位</strong>：SCL（时钟线）保持高电平的同时，将 SDA（数据线）从低电平拉到高电平，产生一个上升沿。</li>
+</ul>
+<h3 id="寻址的详细说明"><a href="#寻址的详细说明" class="headerlink" title="寻址的详细说明"></a>寻址的详细说明</h3><p>以地址为 <code>0x78</code>（读）来进行寻址：</p>
+<ol>
+<li><code>0x78</code> 转换成二进制：<code>01111000</code>，因为地址是 7 位，删掉最后一位成 <code>0111100</code>。</li>
+<li>要读数据，这里 R&#x2F;W 位要为 1。</li>
+<li>将 7 位地址位 + R&#x2F;W 位数字信号以波形形式传输，等待从机 ACK 应答信号。</li>
+<li>从机发送应答信号：主机释放 SDA（就是主机在 SDA 这里写 1，主机与 SDA 断开悬空，因为上拉电阻作用，SDA 这条线呈现高电压；如果没有收到应答信号，SDA 就一直处于高电压），有设备应答时，从机将 SDA 拉低，主机就会检测到低电压，就收到 ACK 了。</li>
+</ol>
+<h3 id="数据传输的详细说明"><a href="#数据传输的详细说明" class="headerlink" title="数据传输的详细说明"></a>数据传输的详细说明</h3><ul>
+<li><p><strong>主 -&gt; 从，从机应答</strong>：主机发送一字节，从机要发送 ACK 了，主机要先释放 SDA（就是主机在 SDA 这里写 1，主机与 SDA 断开悬空，因为上拉电阻作用，SDA 这条线呈现高电压；如果没有收到应答信号，SDA 就一直处于高电压），有设备应答时，从机将 SDA 拉低，主机就会检测到低电压，就收到 ACK 了。</p>
+</li>
+<li><p><strong>从 -&gt; 主，主机应答</strong>：从机发送一字节，主机要发送 ACK 了，从机要先释放 SDA（就是从机在 SDA 这里写 1，从机与 SDA 断开悬空，因为上拉电阻作用，SDA 这条线呈现高电压；如果没有收到应答信号，SDA 就一直处于高电压），有设备应答时，主机将 SDA 拉低，从机就会检测到低电压，就收到 ACK 了。</p>
+</li>
+</ul>
+<hr>
+<h2 id="十、寄存器开发（STM32F103ZET6）"><a href="#十、寄存器开发（STM32F103ZET6）" class="headerlink" title="十、寄存器开发（STM32F103ZET6）"></a>十、寄存器开发（STM32F103ZET6）</h2><ol>
+<li><p>先看原理图，看哪些设备接了哪些引脚。</p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611041121597.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611041121597.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><br><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611041131230.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611041131230.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
+</li>
+<li><p>再看数据手册，看这些引脚挂载在哪些总线（APB2），以及 I&#x2F;O 口的结构图中需要哪些寄存器。</p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611041133717.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611041133717.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><br><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611041141132.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611041141132.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
+</li>
+<li><p>然后看参考手册（搜 <code>RCC</code>），看怎么在寄存器（<code>RCC_APB2ENR</code>）使能引脚总线，以及该寄存器存在的复位值。</p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611041144793.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611041144793.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
+</li>
+<li><p>在 Keil 中找到 <code>go to</code> 到 <code>APBENR</code> 的定义，发现它在 <code>RCC_TypeDef</code> 结构体中，继续找有相关宏定义指针 <code>RCC</code> 来直接用，<code>RCC-&gt;APBENR</code>，来对该寄存器第几位置为 1。</p>
+</li>
+<li><p>看参考手册 <code>GPIOx</code> 端口在第几位，进行或运算将其置 1。</p>
+</li>
+<li><p>查看参考手册找到端口配置 <code>GPIOx_CRL</code> 及复位值，在 Keil 中 <code>go to</code> 到 <code>GPIOE</code>，发现它是指针类型 <code>GPIOE-&gt;CRL</code>。</p>
+</li>
+<li><p><code>GPIOE-&gt;CRL &amp;= ~</code> 清空该位，<code>|=</code> 进行置位。</p>
+</li>
+<li><p>继续看参考手册操作 E 端口第几个引脚在第几位，<code>GPIOx-&gt;IDR</code> 输入寄存器和 <code>GPIOx-&gt;ODR</code> 输出寄存器进行相关运算，进行相关输入和输出。</p>
+</li>
+</ol>
+<hr>
+<h2 id="十一、基本定时器"><a href="#十一、基本定时器" class="headerlink" title="十一、基本定时器"></a>十一、基本定时器</h2><ol>
+<li><p>在数据手册查找定时器：</p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611091943219.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611091943219.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="有哪些基本定时器"></p>
+<p>在器件一览中可以看到，基本定时器有 <strong>TIM6、TIM7</strong>。</p>
+<p>TIM6&#x2F;TIM7 是内部定时器，没有外部输入&#x2F;外部输出，所以在数据手册的引脚分布图&#x2F;Pinout 中找不到它们；在引脚复用表中也找不到它们；它们也不是内核的东西，在内核手册中也找不到。</p>
+</li>
+<li><p>查找时钟树，看到达基本定时器的频率：</p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611092020049.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611092020049.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="时钟树-基本定时器的频率"></p>
+</li>
+<li><p>看参考手册：</p>
+<p>这里重点看整个发生过程和知道有<strong>影子寄存器</strong>。</p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611092044704.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611092044704.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="参考手册-定时器过程"></p>
+<p><strong>时基单元介绍</strong></p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611092047546.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611092047546.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="时基单元介绍"></p>
+<p><strong>计数相关内容</strong></p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611092050752.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611092050752.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="计数相关内容"></p>
+<p><strong>时钟源相关内容</strong></p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611092052942.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611092052942.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="时钟源相关内容"></p>
+</li>
+</ol>
+<hr>
+<h2 id="十二、NVIC（Nested-Vectored-Interrupt-Controller，嵌套向量中断控制器）"><a href="#十二、NVIC（Nested-Vectored-Interrupt-Controller，嵌套向量中断控制器）" class="headerlink" title="十二、NVIC（Nested Vectored Interrupt Controller，嵌套向量中断控制器）"></a>十二、NVIC（Nested Vectored Interrupt Controller，嵌套向量中断控制器）</h2><p>以下红字不一定是重要部分，了解即可。</p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111547506.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111547506.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
+<p>这张图没多大用，每个中断占一位，一个寄存器控制 32 位，一个数组控制一个寄存器，也就是说一个 32 位类型的数组最多能控制 32 位。</p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111627086.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111627086.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
+<h3 id="NVIC-相关寄存器"><a href="#NVIC-相关寄存器" class="headerlink" title="NVIC 相关寄存器"></a>NVIC 相关寄存器</h3><ul>
+<li><p><strong>中断置位使能寄存器</strong></p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111649666.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111649666.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
+</li>
+<li><p><strong>中断清除使能寄存器</strong></p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111656511.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111656511.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
+</li>
+<li><p><strong>中断置位挂起寄存器</strong></p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111705099.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111705099.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
+</li>
+<li><p><strong>中断清除挂起寄存器</strong></p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111716859.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111716859.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
+</li>
+<li><p><strong>中断激活位寄存器</strong></p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111722617.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111722617.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
+</li>
+<li><p><strong>中断优先级寄存器</strong></p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111740676.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111740676.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
+</li>
+<li><p><strong>软件触发中断寄存器</strong>（不咋用，了解一下）</p>
+<p><img src="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111745584.png" class="lazyload" data-srcset="https://images-1374715566.cos.ap-beijing.myqcloud.com/tuchuang/202611111745584.png" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></p>
+</li>
+</ul>
 
   </div>
   <!-- 原文链接/阅读更多：仅当page.link存在时显示 -->
@@ -3298,10 +3388,10 @@ document.addEventListener('DOMContentLoaded', function () {
     <div class='new-meta-box'>
       
         
-          <div class="new-meta-item date" itemprop="dateModified" datetime="2026-11-02T21:12:07+08:00">
+          <div class="new-meta-item date" itemprop="dateModified" datetime="2026-11-13T09:28:03+08:00">
   <a class='notlink'>
     <i class="fa-solid fa-edit fa-fw" aria-hidden="true"></i>
-    <p>更新于：Nov 2, 2026</p>
+    <p>更新于：Nov 13, 2026</p>
   </a>
 </div>
 
@@ -3491,7 +3581,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
     <div class='content'>
-        <ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%A0%87%E5%87%86%E5%BA%93%E5%88%9B%E5%BB%BA%E5%B7%A5%E7%A8%8B%E6%89%80%E9%9C%80%E6%96%87%E4%BB%B6"><span class="toc-text">标准库创建工程所需文件</span></a></li><li class="toc-item toc-level-2"><a class="toc-link"><span class="toc-text"></span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%80%8E%E4%B9%88%E9%85%8D%E5%90%88%E5%B7%A5%E4%BD%9C%E7%9A%84%EF%BC%9F"><span class="toc-text">怎么配合工作的？</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%80%8E%E4%B9%88%E4%BB%8EST%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99%E4%B8%8B%E8%BD%BD%E6%A0%87%E5%87%86%E5%BA%93%EF%BC%9F"><span class="toc-text">怎么从ST官方网站下载标准库？</span></a></li></ol></li></ol>
+        <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E4%BB%80%E4%B9%88%E6%98%AF-STM32%EF%BC%9F"><span class="toc-text">一、什么是 STM32？</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E4%B8%BA%E4%BB%80%E4%B9%88%E7%94%A8-STM32%EF%BC%9F"><span class="toc-text">二、为什么用 STM32？</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E5%BA%94%E7%94%A8%E5%9C%BA%E6%99%AF"><span class="toc-text">三、应用场景</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81STM32-%E4%BA%A7%E5%93%81%E7%B3%BB%E5%88%97"><span class="toc-text">四、STM32 产品系列</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94%E3%80%81STM32F103C8T6-%E4%BB%8B%E7%BB%8D"><span class="toc-text">五、STM32F103C8T6 介绍</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%9E%8B%E5%8F%B7%E8%A7%A3%E6%9E%90"><span class="toc-text">型号解析</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%9B%B8%E5%85%B3%E6%89%8B%E5%86%8C"><span class="toc-text">相关手册</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%BC%95%E8%84%9A%E5%88%86%E5%B8%83"><span class="toc-text">引脚分布</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%89%B9%E6%AE%8A%E5%BC%95%E8%84%9A"><span class="toc-text">特殊引脚</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%99%AE%E9%80%9A%E5%BC%95%E8%84%9A%E5%91%BD%E5%90%8D%E8%A7%84%E5%88%99"><span class="toc-text">普通引脚命名规则</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%8D%95%E7%89%87%E6%9C%BA%E5%86%85%E9%83%A8%E7%BB%93%E6%9E%84%E6%A1%86%E5%9B%BE"><span class="toc-text">单片机内部结构框图</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AD%E3%80%81STM32F103ZET6-%E4%BB%8B%E7%BB%8D"><span class="toc-text">六、STM32F103ZET6 介绍</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%9E%8B%E5%8F%B7%E8%A7%A3%E6%9E%90-1"><span class="toc-text">型号解析</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%A0%87%E5%87%86%E5%BA%93%E5%88%9B%E5%BB%BA%E5%B7%A5%E7%A8%8B%E6%89%80%E9%9C%80%E6%96%87%E4%BB%B6"><span class="toc-text">标准库创建工程所需文件</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%80%8E%E4%B9%88%E9%85%8D%E5%90%88%E5%B7%A5%E4%BD%9C%E7%9A%84%EF%BC%9F"><span class="toc-text">怎么配合工作的？</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%80%8E%E4%B9%88%E4%BB%8E-ST-%E5%AE%98%E6%96%B9%E7%BD%91%E7%AB%99%E4%B8%8B%E8%BD%BD%E6%A0%87%E5%87%86%E5%BA%93%EF%BC%9F"><span class="toc-text">怎么从 ST 官方网站下载标准库？</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%83%E3%80%81GPIO-%E5%B7%A5%E4%BD%9C%E6%A8%A1%E5%BC%8F"><span class="toc-text">七、GPIO 工作模式</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BB%80%E4%B9%88%E6%98%AF%E5%B7%A5%E4%BD%9C%E6%A8%A1%E5%BC%8F%EF%BC%9F"><span class="toc-text">什么是工作模式？</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E8%BF%99%E4%B9%88%E5%A4%9A%E7%A7%8D%E5%B7%A5%E4%BD%9C%E6%A8%A1%E5%BC%8F%EF%BC%9F"><span class="toc-text">为什么有这么多种工作模式？</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#GPIO-%E7%9A%84-4-%E7%A7%8D%E8%BE%93%E5%87%BA%E6%A8%A1%E5%BC%8F"><span class="toc-text">GPIO 的 4 种输出模式</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#%E6%8E%A8%E6%8C%BD"><span class="toc-text">推挽</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%BC%80%E6%BC%8F"><span class="toc-text">开漏</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E9%80%9A%E7%94%A8"><span class="toc-text">通用</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#%E5%A4%8D%E7%94%A8"><span class="toc-text">复用</span></a></li></ol></li><li class="toc-item toc-level-3"><a class="toc-link" href="#I-O-%E5%BC%95%E8%84%9A%E7%9A%84%E6%9C%80%E5%A4%A7%E8%BE%93%E5%87%BA%E9%80%9F%E5%BA%A6"><span class="toc-text">I&#x2F;O 引脚的最大输出速度</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#GPIO-%E7%9A%84-4-%E7%A7%8D%E8%BE%93%E5%85%A5%E6%A8%A1%E5%BC%8F"><span class="toc-text">GPIO 的 4 种输入模式</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AB%E3%80%81%E4%B8%B2%E5%8F%A3%EF%BC%88USART%EF%BC%89%E7%9B%B8%E5%85%B3%E5%9B%BE%E7%89%87"><span class="toc-text">八、串口（USART）相关图片</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B9%9D%E3%80%81I2C-%E5%8D%8F%E8%AE%AE"><span class="toc-text">九、I2C 协议</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#I2C-%E9%80%9A%E4%BF%A1%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%B5%81%E7%A8%8B"><span class="toc-text">I2C 通信的基本流程</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#I2C-%E7%9A%84%E6%95%B0%E6%8D%AE%E5%B8%A7%E6%A0%BC%E5%BC%8F"><span class="toc-text">I2C 的数据帧格式</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%80%8E%E4%B9%88%E5%8F%91%E9%80%81%E8%B5%B7%E5%A7%8B%E4%BD%8D%E5%92%8C%E5%81%9C%E6%AD%A2%E4%BD%8D%EF%BC%9F"><span class="toc-text">怎么发送起始位和停止位？</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AF%BB%E5%9D%80%E7%9A%84%E8%AF%A6%E7%BB%86%E8%AF%B4%E6%98%8E"><span class="toc-text">寻址的详细说明</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%95%B0%E6%8D%AE%E4%BC%A0%E8%BE%93%E7%9A%84%E8%AF%A6%E7%BB%86%E8%AF%B4%E6%98%8E"><span class="toc-text">数据传输的详细说明</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8D%81%E3%80%81%E5%AF%84%E5%AD%98%E5%99%A8%E5%BC%80%E5%8F%91%EF%BC%88STM32F103ZET6%EF%BC%89"><span class="toc-text">十、寄存器开发（STM32F103ZET6）</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8D%81%E4%B8%80%E3%80%81%E5%9F%BA%E6%9C%AC%E5%AE%9A%E6%97%B6%E5%99%A8"><span class="toc-text">十一、基本定时器</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8D%81%E4%BA%8C%E3%80%81NVIC%EF%BC%88Nested-Vectored-Interrupt-Controller%EF%BC%8C%E5%B5%8C%E5%A5%97%E5%90%91%E9%87%8F%E4%B8%AD%E6%96%AD%E6%8E%A7%E5%88%B6%E5%99%A8%EF%BC%89"><span class="toc-text">十二、NVIC（Nested Vectored Interrupt Controller，嵌套向量中断控制器）</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#NVIC-%E7%9B%B8%E5%85%B3%E5%AF%84%E5%AD%98%E5%99%A8"><span class="toc-text">NVIC 相关寄存器</span></a></li></ol></li></ol>
     </div>
   </section>
 
